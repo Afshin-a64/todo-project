@@ -1,0 +1,3 @@
+<i class="fa-solid fa-check" style="color: #63E6BE;"></i>
+<i class="fa-solid fa-xmark" style="color: #FFD43B;"></i>
+<i class="fa-solid fa-trash" style="color: #ed0c0c;"></i>
